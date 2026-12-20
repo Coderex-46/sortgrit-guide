@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SortRight: sort your waste right (English, Hindi, Marathi)</title>
+<meta name="claude:search" content="A mobile-friendly guide that shows which household waste goes in which of four colour-coded bins: wet, dry, sanitary and special care. It has English, Hindi and Marathi tabs, a short how-it-works section and a floor score explanation. Looks like a clean card layout with four colour blocks.">
+<style>
+:root{--ink:#16231c;--mut:#5b6b62;--bg:#f4f7f5;--card:#fff;--g:#1E7A4C;--b:#1F5FA8;--o:#B45309;--p:#6B3FA0}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari","Mangal",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:#0f3d2a;color:#fff;padding:22px 18px 18px}
+header h1{margin:0 0 4px;font-size:26px;letter-spacing:.2px}
+header p{margin:0;opacity:.9;font-size:15px}
+.tabs{display:flex;gap:8px;padding:12px 14px;position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid #dbe4de}
+.tabs button{flex:1;padding:12px 6px;font-size:17px;border:2px solid #0f3d2a;background:#fff;color:#0f3d2a;border-radius:10px;font-weight:600}
+.tabs button[aria-pressed=true]{background:#0f3d2a;color:#fff}
+main{max-width:640px;margin:0 auto;padding:14px}
+.lang{display:none}.lang.on{display:block}
+.card{background:var(--card);border-radius:14px;margin:12px 0;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card h2{margin:0;padding:12px 16px;color:#fff;font-size:20px}
+.card p{margin:0;padding:12px 16px;font-size:17px}
+.card .no{padding-top:0;color:var(--mut);font-size:15px}
+.w h2{background:var(--g)}.d h2{background:var(--b)}.s h2{background:var(--o)}.c h2{background:var(--p)}
+.rule{background:#fff8e1;border-left:5px solid #f0b400;padding:12px 14px;border-radius:8px;font-size:16px;margin:14px 0}
+h3{margin:22px 0 6px;font-size:19px}
+ol{padding-left:22px;margin:6px 0}li{margin:6px 0}
+.note{font-size:13px;color:var(--mut);margin:18px 0 30px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:0 14px 28px}
+</style>
+</head>
+<body>
+<header>
+<h1>SortRight</h1>
+<p id="sub">Four bins. Four colours. Sort waste at the source.</p>
+</header>
+<nav class="tabs" aria-label="Language">
+<button data-l="en" aria-pressed="true">English</button>
+<button data-l="hi" aria-pressed="false">हिन्दी</button>
+<button data-l="mr" aria-pressed="false">मराठी</button>
+</nav>
+<main>
+
+<section class="lang on" id="en">
+<div class="rule"><b>From 1 April 2026</b> households must keep waste in four streams: wet, dry, sanitary and special care.</div>
+<div class="card w"><h2>Green: Wet</h2><p>Food scraps, peels, tea leaves, flowers.</p></div>
+<div class="card d"><h2>Blue: Dry</h2><p>Clean paper, plastic, metal, glass, cardboard.</p><p class="no">Rinse containers first.</p></div>
+<div class="card s"><h2>Orange: Sanitary</h2><p>Used diapers and pads. Wrap them and mark a red dot.</p></div>
+<div class="card c"><h2>Purple: Special care</h2><p>Batteries, bulbs, medicines, paint, e-waste.</p></div>
+<div class="rule">Never mix. Do not burn waste. Oily or food-soiled paper: put it in the wet bin if it is mostly food, otherwise ask your housekeeping staff.</div>
+<h3>How SortRight works in your building</h3>
+<ol>
+<li><b>Colour-coded bins</b> with picture labels, and this guide on the wall.</li>
+<li><b>Scan the QR</b> on a bin or floor to open this guide in your language.</li>
+<li><b>Housekeeping ticks 4 boxes</b> per floor each day: wet clean, dry clean, sanitary wrapped, special care separate.</li>
+<li><b>Daily floor score</b> goes on the notice board: ticks "yes" out of 4, as a percentage. Floors are shown, never individuals.</li>
+</ol>
+<p class="note">SortRight is a student concept project (Nirman Lab, Mumbai 3.0 theme). The scoring screens are wireframes, not a live app yet. Local rules may differ slightly, for example some municipal messages call the fourth stream "domestic hazardous". Follow your society or municipal notice if it differs.</p>
+</section>
+
+<section class="lang" id="hi" lang="hi">
+<div class="rule"><b>1 अप्रैल 2026 से</b> घरों को कचरा चार प्रकार में अलग रखना है: गीला, सूखा, सैनिटरी और विशेष देखभाल।</div>
+<div class="card w"><h2>हरा: गीला</h2><p>खाने का कचरा, छिलके, चायपत्ती, फूल।</p></div>
+<div class="card d"><h2>नीला: सूखा</h2><p>साफ कागज, प्लास्टिक, धातु, कांच, गत्ता।</p><p class="no">डिब्बे पहले धो लें।</p></div>
+<div class="card s"><h2>नारंगी: सैनिटरी</h2><p>इस्तेमाल किए डायपर और पैड। लपेटें और लाल बिंदी लगाएं।</p></div>
+<div class="card c"><h2>बैंगनी: विशेष देखभाल</h2><p>बैटरी, बल्ब, दवाइयां, पेंट, ई-कचरा।</p></div>
+<div class="rule">कचरा मिलाएं नहीं। कचरा जलाएं नहीं। तेल या खाने से गंदा कागज: ज्यादातर खाना हो तो गीले डिब्बे में डालें, वरना हाउसकीपिंग स्टाफ से पूछें।</div>
+<h3>आपकी इमारत में SortRight कैसे काम करता है</h3>
+<ol>
+<li><b>रंगीन डिब्बे</b>, तस्वीर वाले लेबल, और दीवार पर यह गाइड।</li>
+<li><b>QR स्कैन करें</b>, डिब्बे या फ्लोर पर लगा हुआ, और अपनी भाषा में गाइड खोलें।</li>
+<li><b>हाउसकीपिंग रोज 4 खाने टिक करता है</b> हर फ्लोर के लिए: गीला साफ, सूखा साफ, सैनिटरी लपेटा हुआ, विशेष देखभाल अलग।</li>
+<li><b>रोज का फ्लोर स्कोर</b> नोटिस बोर्ड पर: 4 में से "हां" टिक, प्रतिशत में। फ्लोर दिखाए जाते हैं, कोई व्यक्ति नहीं।</li>
+</ol>
+<p class="note">SortRight एक छात्र कॉन्सेप्ट प्रोजेक्ट है (निर्माण लैब, मुंबई 3.0)। स्कोर स्क्रीन अभी वायरफ्रेम हैं, चालू ऐप नहीं। स्थानीय नियम थोड़े अलग हो सकते हैं। अपनी सोसायटी या महानगरपालिका की सूचना मानें।</p>
+</section>
+
+<section class="lang" id="mr" lang="mr">
+<div class="rule"><b>1 एप्रिल 2026 पासून</b> घरांनी कचरा चार प्रकारांत वेगळा ठेवायचा आहे: ओला, सुका, सॅनिटरी आणि विशेष काळजी.</div>
+<div class="card w"><h2>हिरवा: ओला</h2><p>उरलेले अन्न, साली, चहापत्ती, फुले.</p></div>
+<div class="card d"><h2>निळा: सुका</h2><p>स्वच्छ कागद, प्लास्टिक, धातू, काच, खोके.</p><p class="no">डबे आधी धुवा.</p></div>
+<div class="card s"><h2>नारिंगी: सॅनिटरी</h2><p>वापरलेले डायपर आणि पॅड. गुंडाळा आणि लाल ठिपका लावा.</p></div>
+<div class="card c"><h2>जांभळा: विशेष काळजी</h2><p>बॅटरी, बल्ब, औषधे, रंग, ई-कचरा.</p></div>
+<div class="rule">कचरा मिसळू नका. कचरा जाळू नका. तेलकट किंवा अन्नाने खराब झालेला कागद: बहुतेक अन्न असेल तर ओल्या डब्यात टाका, नाहीतर हाऊसकीपिंग स्टाफला विचारा.</div>
+<h3>तुमच्या इमारतीत SortRight कसे चालते</h3>
+<ol>
+<li><b>रंगीत डबे</b>, चित्र असलेली लेबले आणि भिंतीवर हे मार्गदर्शक.</li>
+<li><b>QR स्कॅन करा</b>, डब्यावर किंवा मजल्यावर लावलेला, आणि तुमच्या भाषेत मार्गदर्शक उघडा.</li>
+<li><b>हाऊसकीपिंग रोज 4 चौकटी टिक करते</b> प्रत्येक मजल्यासाठी: ओला स्वच्छ, सुका स्वच्छ, सॅनिटरी गुंडाळलेले, विशेष काळजी वेगळी.</li>
+<li><b>रोजचा मजला स्कोअर</b> सूचना फलकावर: 4 पैकी "होय" टिक, टक्केवारीत. मजले दाखवले जातात, कोणतीही व्यक्ती नाही.</li>
+</ol>
+<p class="note">SortRight हा विद्यार्थ्यांचा संकल्पना प्रकल्प आहे (निर्माण लॅब, मुंबई 3.0). स्कोअर स्क्रीन सध्या वायरफ्रेम आहेत, चालू अ‍ॅप नाही. स्थानिक नियम थोडे वेगळे असू शकतात. तुमच्या सोसायटीची किंवा महापालिकेची सूचना पाळा.</p>
+</section>
+
+</main>
+<footer>SortRight concept · Nirman Lab · Mumbai 3.0 · SDG 12, SDG 11</footer>
+<script>
+var subs={en:"Four bins. Four colours. Sort waste at the source.",hi:"चार डिब्बे। चार रंग। कचरा स्रोत पर ही अलग करें।",mr:"चार डबे. चार रंग. कचरा स्रोतावरच वेगळा करा."};
+function show(l){
+  document.querySelectorAll(".lang").forEach(function(s){s.classList.toggle("on",s.id===l)});
+  document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
+  document.getElementById("sub").textContent=subs[l];
+  document.documentElement.lang=l;
+}
+document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){show(b.dataset.l)})});
+var p=(navigator.language||"en").slice(0,2);
+if(p==="hi"||p==="mr")show(p);
+</script>
+</body>
+</html>
